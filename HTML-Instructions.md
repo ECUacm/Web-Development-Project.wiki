@@ -37,6 +37,7 @@ The `<body>` tag is where you will be putting the bulk of your content, like par
 `<li>` = Individual lines in the list. The style of the lines depend on the type of list
 
 `<table>` = Table. A grid that organizes information
+`<th>` = Table Header. The `<th>` tag ensures that each column in the `<table>` will have a title
 `<tr>` = Table Row. All the individual cells will go within the <tr> tags. The `<tr>` tags will always go between the `<table>` tags
 `<td>` = Table Cell. The <td> tags house the actual content within the `<table>`
 (I will discuss how to style a table in the CSS Instructions Wikipage)
