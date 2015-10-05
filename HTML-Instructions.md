@@ -32,13 +32,13 @@ The `<body>` tag is where you will be putting the bulk of your content, like par
 `<u>` = Underline. Underlines the text
 `<del>` = Deleted. Can be used to show how a webpage's content has been changed
 
-`<ul>` = Unordered List. Containts only bulletins
+`<ul>` = Unordered List. Contains only bulletins
 `<ol>` = Ordered List. Contains numbers, letters, roman numerals, etc.
 `<li>` = Individual lines in the list. The style of the lines depend on the type of list
 
 `<table>` = Table. A grid that organizes information
-`<tr>` = Table Row. All the individual cells will go within the <tr> tags. The <tr> tags will always go between the `<table>` tags
-`<td>` = Table Cell. The <td> tags house the actual content within the <table>
+`<tr>` = Table Row. All the individual cells will go within the <tr> tags. The `<tr>` tags will always go between the `<table>` tags
+`<td>` = Table Cell. The <td> tags house the actual content within the `<table>`
 (I will discuss how to style a table in the CSS Instructions Wikipage)
 
 `<button type= "button">Click me!</button>` = Button. With JavaScript, you can give the button functionality
