@@ -47,6 +47,6 @@ The `<body>` tag is where you will be putting the bulk of your content, like par
 `<button type= "button">Click me!</button>` = Button. With JavaScript, you can give the button functionality
 `<input type= "input" name= "Insert name for input" placeholder= "optional" value= "Text that can serve as a placeholder before user interaction">`(SA) = Input Box. User can input content to be processed by JavaScript. The type can be replaced with "password", so when the user inputs text, it will output bullet points instead
 
-Last Edit: October 5th
+Last Edit: October 5th, 2015
 
  
