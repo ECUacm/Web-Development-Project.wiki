@@ -32,17 +32,17 @@ The `<body>` tag is where you will be putting the bulk of your content, like par
 `<u>` = Underline. Underlines the text
 `<del>` = Deleted. Can be used to show how a webpage's content has been changed
 
-<ul> = Unordered List. Containts only bulletins
-<ol> = Ordered List. Contains numbers, letters, roman numerals, etc.
-<li> = Individual lines in the list. The style of the lines depend on the type of list
+`<ul>` = Unordered List. Containts only bulletins
+`<ol>` = Ordered List. Contains numbers, letters, roman numerals, etc.
+`<li>` = Individual lines in the list. The style of the lines depend on the type of list
 
-<table> = Table. A grid that organizes information
-<tr> = Table Row. All the individual cells will go within the <tr> tags. The <tr> tags will always go between the <table> tags
-<td> = Table Cell. The <td> tags house the actual content within the <table>
+`<table>` = Table. A grid that organizes information
+`<tr>` = Table Row. All the individual cells will go within the <tr> tags. The <tr> tags will always go between the `<table>` tags
+`<td>` = Table Cell. The <td> tags house the actual content within the <table>
 (I will discuss how to style a table in the CSS Instructions Wikipage)
 
-<button type= "button">Click me!</button> = Button. With JavaScript, you can give the button functionality
-<input type= "input" name= "Insert name for input" placeholder= "optional" value= "Text that can serve as a placeholder before user interaction">(SA) = Input Box. User can input content to be processed by JavaScript. The type can be replaced with "password", so when the user inputs text, it will output bullet points instead
+`<button type= "button">Click me!</button>` = Button. With JavaScript, you can give the button functionality
+`<input type= "input" name= "Insert name for input" placeholder= "optional" value= "Text that can serve as a placeholder before user interaction">`(SA) = Input Box. User can input content to be processed by JavaScript. The type can be replaced with "password", so when the user inputs text, it will output bullet points instead
 
 Last Edit: October 5th
 
