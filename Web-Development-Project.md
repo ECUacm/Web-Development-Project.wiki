@@ -20,4 +20,6 @@ For this project, we are redesigning the current ACM website using Polymer, a we
 5.Release
 -We will upload the webpages and release it as a final product
 
-Last Edit: September 25, 2015
+The HTML, CSS, and JavaScript wiki pages are designed to explain all the concepts that the team will need while editing the website
+
+Last Edit: October 5th, 2015
