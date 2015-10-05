@@ -14,7 +14,7 @@ The     `<html>`     tag is required so that the browser will understand how to 
 
 The     `<head>` tag is where you put the technical information, such as importing an external file(CSS, JavaScript, etc.). It is also where you would put the `<script>` tags, if you were putting JavaScipt directly into your webpage
 
-In the `<head>` tag, and external CSS file can be imported by adding the tag `<link rel="stylesheet" type="text/css" href="Name of CSS file.css">`(be sure to add the ".css" file extension). You can also import and external JavaScript file using `<script src="Name of JavaScript file.js"></script>`(be sure to add the ".js file extension")
+In the `<head>` tag, and external CSS file can be imported by adding the tag `<link rel="stylesheet" type="text/css" href="Name of CSS file.css">`(be sure to add the ".css" file extension). You can also import an external JavaScript file using `<script src="Name of JavaScript file.js"></script>`(be sure to add the ".js file extension")
 
 The `<title>` tag is designed for the sole purpose of naming the tab that the webpage is rendered in. This is just meant to help viewers to know where they are on your website
 
