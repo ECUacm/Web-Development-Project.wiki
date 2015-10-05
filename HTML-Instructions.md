@@ -10,6 +10,8 @@ There are 2 types of tags. Opening and closing, and stand alone tags
 
 `<This tag exists on its own>`- when I show a stand alone tag, I will preface it with the abbreviation "SA", which means "Stand Alone"
 
+`<!--This is a comment. Comments inside the document will be ignored by the browser. Comments are meant to just be notes for future web developers to look over when they edit your code-->`
+
 The     `<html>`     tag is required so that the browser will understand how to go about rendering the file you give it. Everything you code MUST go between the <html> tags.
 
 The     `<head>` tag is where you put the technical information, such as importing an external file(CSS, JavaScript, etc.). It is also where you would put the `<script>` tags, if you were putting JavaScipt directly into your webpage
