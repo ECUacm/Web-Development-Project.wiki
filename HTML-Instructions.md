@@ -18,19 +18,19 @@ The `<title>` tag is designed for the sole purpose of naming the tab that the we
 
 The `<body>` tag is where you will be putting the bulk of your content, like paragraphs, tables, pictures, etc.
 
-<h1>-<h6> = Headers. The <h1> tag is the largest header. As you get closer to <h6> the header will get smaller
-<p> = Paragraphs. Adding sets of <p> after one another will result in new paragraphs
-<br>(SA) = Line Break. This tag simply skips the next line. Can be used to add spaces between paragraphs
-<hr>(SA) = Horizontal Line. Generates a horizontal line that breaks content up into sections
-<a href = "Insert a web link"></a> = Links whatever is between the tags to the website you linked it to. Images and text will both be affected by the tags and will connect to the web link
-<img alt= "text that will replace the image" src= "link to image" height= "number" width= "number">(SA) = Inserts an image. You can determine the size of the image within the tag itself. If the image doesn't render for some reason, "alt" insures that something will show up in its place
-<b> = Bold. Bolds the text between the tags
-<i> = Italics. Italicizes the text
-<sub> = Subscript. Shrinks the text and lowers it below the sentence line
-<sup> = Superscript. Shrinks the text and raises it above the sentence line
-<mark> = Marked. Highlights the text
-<u> = Underline. Underlines the text
-<del> = Deleted. Can be used to show how a webpage's content has been changed
+`<h1>-<h6>` = Headers. The <h1> tag is the largest header. As you get closer to <h6> the header will get smaller
+`<p>` = Paragraphs. Adding sets of <p> after one another will result in new paragraphs
+`<br>`(SA) = Line Break. This tag simply skips the next line. Can be used to add spaces between paragraphs
+`<hr>`(SA) = Horizontal Line. Generates a horizontal line that breaks content up into sections
+`<a href = "Insert a web link"></a>` = Links whatever is between the tags to the website you linked it to. Images and text will both be affected by the tags and will connect to the web link
+`<img alt= "text that will replace the image" src= "link to image" height= "number" width= "number">`(SA) = Inserts an image. You can determine the size of the image within the tag itself. If the image doesn't render for some reason, "alt" insures that something will show up in its place
+`<b>` = Bold. Bolds the text between the tags
+`<i>` = Italics. Italicizes the text
+`<sub>` = Subscript. Shrinks the text and lowers it below the sentence line
+`<sup>` = Superscript. Shrinks the text and raises it above the sentence line
+`<mark>` = Marked. Highlights the text
+`<u>` = Underline. Underlines the text
+`<del>` = Deleted. Can be used to show how a webpage's content has been changed
 
 <ul> = Unordered List. Containts only bulletins
 <ol> = Ordered List. Contains numbers, letters, roman numerals, etc.
