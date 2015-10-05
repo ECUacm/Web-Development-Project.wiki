@@ -18,8 +18,8 @@ The `<title>` tag is designed for the sole purpose of naming the tab that the we
 
 The `<body>` tag is where you will be putting the bulk of your content, like paragraphs, tables, pictures, etc.
 
-`<h1>-<h6>` = Headers. The <h1> tag is the largest header. As you get closer to <h6> the header will get smaller
-`<p>` = Paragraphs. Adding sets of <p> after one another will result in new paragraphs
+`<h1>-<h6>` = Headers. The `<h1>` tag is the largest header. As you get closer to `<h6>` the header will get smaller
+`<p>` = Paragraphs. Adding sets of `<p>` after one another will result in new paragraphs
 `<br>`(SA) = Line Break. This tag simply skips the next line. Can be used to add spaces between paragraphs
 `<hr>`(SA) = Horizontal Line. Generates a horizontal line that breaks content up into sections
 `<a href = "Insert a web link"></a>` = Links whatever is between the tags to the website you linked it to. Images and text will both be affected by the tags and will connect to the web link
