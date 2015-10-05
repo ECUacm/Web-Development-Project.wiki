@@ -1,8 +1,8 @@
-``The current version of HTML is HTML5
+The current version of HTML is HTML5
 
 The file extension for HTML5 is ".html"
 
-The basic layout for an HTML5 webpage involves the <html>,<head>,<title>,and <body> tags
+The basic layout for an HTML5 webpage involves the `<html>,<head>,<title>,and <body>` tags
 
 There are 2 types of tags. Opening and closing, and stand alone tags
 
