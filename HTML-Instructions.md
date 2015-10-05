@@ -8,11 +8,11 @@ There are 2 types of tags. Opening and closing, and stand alone tags
 
     <opening> anything between the tags is affected by the tags </ending>
 
-<This tag exists on its own>- when I show a stand alone tag, I will preface it with the abbreviation "SA", which means "Stand Alone"
+    <This tag exists on its own>- when I show a stand alone tag, I will preface it with the abbreviation "SA", which means "Stand Alone"
 
-The <html> tag is required so that the browser will understand how to go about rendering the file you give it. Everything you code MUST go between the <html> tags.
+The     <html> tag is required so that the browser will understand how to go about rendering the file you give it. Everything you code MUST go between the <html> tags.
 
-The <head> tag is where you put the technical information, such as importing an external file(CSS, JavaScript, etc.). It is also where you would put the <script> tags, if you were putting JavaScipt directly into your webpage
+The     <head> tag is where you put the technical information, such as importing an external file(CSS, JavaScript, etc.). It is also where you would put the <script> tags, if you were putting JavaScipt directly into your webpage
 
 The <title> tag is designed for the sole purpose of naming the tab that the webpage is rendered in. This is just meant to help viewers to know where they are on your website
 
