@@ -65,19 +65,19 @@ A class would use '.' to preface the selector
 
 Here is an example of these 2 types in action
 
-`<html>`
-`<head>`
-`<style>`
-`html{`
-`background-color: gray;`
-`}  `
-`.group{`
+`<html>`  
+`<head>`  
+`<style>`  
+`html{`  
+`background-color: gray;`  
+`}  `  
+`.group{`  
 `color: red;`
 `text-align: center;`
-`}  `
-`#thatOneGuy{`
+`}  `  
+`#thatOneGuy{`  
 `color: green;`
-`text-align: left;`
+`text-align: left;`  
 `}`
 
 `</style>`  
