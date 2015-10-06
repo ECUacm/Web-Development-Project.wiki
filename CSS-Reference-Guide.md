@@ -80,17 +80,17 @@ Here is an example of these 2 types in action
 `text-align: left;`
 `}`
 
-`</style>`
-`<title>Tab Title</title>`
-`</head>`
+`</style>`  
+`<title>Tab Title</title>`  
+`</head>`  
 
-`<body>`
+`<body>`  
 
-`<h1 class= "group">We're affected by the "group" class!</h1>  `
-`<h1 class= "group">We're affected by the "group" class!</h1>  `
-`<h1 class= "group">We're affected by the "group" class!</h1>`
-`<h1 id= "thatOneGuy">But not me!</h1>`
-`</body>`
+`<h1 class= "group">We're affected by the "group" class!</h1>  `  
+`<h1 class= "group">We're affected by the "group" class!</h1>  `  
+`<h1 class= "group">We're affected by the "group" class!</h1>`  
+`<h1 id= "thatOneGuy">But not me!</h1>`  
+`</body>`  
 
 `</html>`
 
