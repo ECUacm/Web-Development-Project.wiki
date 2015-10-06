@@ -12,6 +12,16 @@ Inline(inside the HTML document)
 
 The `<style>` tags can be declared inside of the `<head>` tag, so that it is easier for future inspectors know where to look for your CSS code. It's not a requirement for the `<style>` tags to be in the `<head>`, however. The `<style>` tags can be declared anywhere in the HTML document, as long as they are between the `<html>` tags
 
+The basic layout for CSS code is as follows:
+
+`Selector(object that you want to select){`
+
+`property: value;`
+
+`}`
+Note: The browser does not care about white space. You can do it in paragraphs or on a single line. The browser does care about whether or not you are opening and closing your brackets correctly and if you are adding the semicolon after the value. The code above and the code below look exactly the same to the browser:
+
+Selector{property:value;}
 
 
 
