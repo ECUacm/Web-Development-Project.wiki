@@ -34,10 +34,64 @@ An example of this code in action would look like this:
 `font-size: 75px(pixels);`
 
 `}`  
+`</style>`  
+This code will search the HTML document for all the `<h1>` tags, and change their sizes to 75 pixels. There are many different types of properties that CSS can affect such as font-family, font-size, font-color, background-color, etc.
+
+A full look at the code in practice can look like this:
+
+`<html>`
+`<head>`
+`<style>h1{font-size:75px;color:red;text-align:center;}html{background-color:blue;}</style>`
+`<title>Tab Title</title>`
+`</head>`
+
+`<body>`
+
+`<h1>Welcome to my Webpage!</h1>`
+`</body>`
+
+`</html>`  
+If you were to copy the code, put it in a text editor with the ".html" extension, and display it in your browser, you would get a blue background with bright red text.
+
+If a web developer was wanting to affect only one tag at a time, or affect a group of tags apart from other tags, IDs and Classes would be used for this situation.
+
+An id is used when you are only planning on affecting one set of tags out of a group of tags
+
+A class would be used to affect entire specific groups of tags
+
+An id would use '#', which would preface the selector
+
+A class would use '.' to preface the selector
+
+Here is an example of these 2 types in action
+
+`<html>`
+`<head>`
+`<style>`
+`html{`
+`background-color: gray;`
+`}  `
+`.group{`
+`color: red;`
+`text-align: center;`
+`}  `
+`#thatOneGuy{`
+`color: green;`
+`text-align: left;`
+`}`
+
 `</style>`
+`<title>Tab Title</title>`
+`</head>`
 
+`<body>`
 
+`<h1 class= "group">We're affected by the "group" class!</h1>  `
+`<h1 class= "group">We're affected by the "group" class!</h1>  `
+`<h1 class= "group">We're affected by the "group" class!</h1>`
+`<h1 id= "thatOneGuy">But not me!</h1>`
+`</body>`
 
-
+`</html>`
 
 ***
