@@ -28,12 +28,12 @@ Note: The browser does not care about white space. You can do it in paragraphs o
 
 An example of this code in action would look like this:
 
-`<style>`
+`<style>`  
 `h1{`
 
 `font-size: 75px(pixels);`
 
-`}`
+`}`  
 `</style>`
 
 
