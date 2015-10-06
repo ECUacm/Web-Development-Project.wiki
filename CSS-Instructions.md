@@ -21,7 +21,7 @@ The basic layout for CSS code is as follows:
 `}`
 Note: The browser does not care about white space. You can do it in paragraphs or on a single line. The browser does care about whether or not you are opening and closing your brackets correctly and if you are adding the semicolon after the value. The code above and the code below look exactly the same to the browser:
 
-Selector{property:value;}
+`Selector{property:value;}`
 
 
 
