@@ -14,7 +14,7 @@ The `<style>` tags can be declared inside of the `<head>` tag, so that it is eas
 
 The basic layout for inline CSS code is as follows:
 
-`<style>`
+`<style>`  
 ``Selector(object that you want to select){``
 
 ``property: value;``
