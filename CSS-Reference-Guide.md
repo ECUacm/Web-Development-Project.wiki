@@ -21,10 +21,22 @@ The basic layout for inline CSS code is as follows:
 
 ``}``
 
-`</style>`
+`</style>`  
 Note: The browser does not care about white space. You can do it in paragraphs or on a single line. The browser does care about whether or not you are opening and closing your brackets correctly and if you are adding the semicolon after the value. The code above and the code below look exactly the same to the browser:
 
-`Selector{property:value;}`
+`<style>Selector{property:value;}</style>`
+
+An example of this code in action would look like this:
+
+`<style>`
+`h1{`
+
+`font-size: 75px(pixels);`
+
+`}`
+`</style>`
+
+
 
 
 
