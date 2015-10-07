@@ -41,7 +41,10 @@ A full look at the code in practice can look like this:
 
 `<html>`  
 `<head>`  
-`<style>h1{font-size:75px;color:red;text-align:center;}html{background-color:blue;}</style>`  
+`<style>  
+h1{font-size:75px;color:red;text-align:center;}  
+html{background-color:blue;}  
+</style>`  
 `<title>Tab Title</title>`  
 `</head>`
 
