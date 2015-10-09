@@ -8,3 +8,6 @@ Before getting to what JavaScript can do, it is important to understand the rela
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/2000px-Client-server-model.svg.png) 
 
+When an user types a website's name into the address bar and hits "enter", the browser sends out the request into the internet and scans for the website's server. When it finds the server, it will request the webpage that the user is asking for, the server will give the browser the webpage, which has already been loaded with HTML, CSS, and Javascript code. The browser would then take that webpage back to the user and render it so that they can see it.
+
+
