@@ -10,4 +10,6 @@ Before getting to what JavaScript can do, it is important to understand the rela
 
 When an user types a website's name into the address bar and hits "enter", the browser sends out the request into the internet and scans for the website's server. When it finds the server, it will request the webpage that the user is asking for, the server will give the browser the webpage, which has already been loaded with HTML, CSS, and Javascript code. The browser would then take that webpage back to the user and render it so that they can see it.
 
+There are 2 ways that JavaScript can affect an HTML file. The code can be used within the `<script>` tags inside the HTML document, or it can be imported as an external file using the tag `<script src="Name of JavaScript file.js">
+</script>`. It is good practice to put the link for the external file inside the `<head>` tags.
 
