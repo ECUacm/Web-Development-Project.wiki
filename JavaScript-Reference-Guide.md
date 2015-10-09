@@ -15,15 +15,15 @@ There are 2 ways that JavaScript can affect an HTML file. The code can be used w
 
 The way that you can begin testing JavaScript in your web browser is by trying to output some text inside the HTML document. The code that would be used to do this would be `document.getElementById("example").innerHTML = "This text was made by JavaScript";`
 
-<html>  
-<head>  
-<script>  
-document.getElementById("example").innerHTML = "This text was made by JavaScript";  
-</script>  
-</head>  
-<title>JavaScript example</title>  
-<body>  
-<h1 id= "example"></h1>  
-</body>  
-</html>
+`<html>  `
+`<head>  `
+`<script>  `
+`document.getElementById("example").innerHTML = "This text was made by JavaScript";  `
+`</script>  `
+`</head>  `
+`<title>JavaScript example</title>  `
+`<body>  `
+`<h1 id= "example"></h1>  `
+`</body>  `
+`</html>`
 
