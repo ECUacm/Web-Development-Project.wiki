@@ -25,5 +25,8 @@ The way that you can begin testing JavaScript in your web browser is by trying t
 `<body>  `  
 `<h1 id= "example"></h1>  `  
 `</body>  `  
-`</html>`  
+`</html>` 
+Note: If you are trying to affect groups of tags, use Class instead. All you have to do is exhange `getElementById("example")` with `getElementsByClassName("example")`. You would also swap out the word "id" inside the `<h1>` tag, with "class".
+
+ 
 
